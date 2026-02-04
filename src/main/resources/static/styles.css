@@ -35,3 +35,14 @@ body{
 .navbar-brand{
     font-weight:700;
 }
+.app-container{
+    align-items: center;
+}
+.app-content{
+    max-width: 700px;
+    background-color: #f5f6f8; 
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}

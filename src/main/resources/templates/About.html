@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${title}">About</title>
+    <div th:insert="fragments/base :: assetsHead"></div>
+</head>
+<body>
+
+<nav th:replace="fragments/navbar :: navbar"></nav>
+
+<div class="app-container">
+        <h1> Tekken Reborn</h1>
+
+    <div class="app-content">
+
+        <h4>Overview</h4>
+        <p>
+            Tekken Reborn combines classic Tekken-style combat with modern online features and extensive character customization.
+            Master tight combos, learn character matchups, and climb the leaderboards. Whether you're a casual player or a tournament contender,
+            Tekken Reborn offers depth and excitement for players of all skill levels.
+        </p>
+    </div>
+</div>
+
+<div th:insert="fragments/base :: assetsScripts"></div>
+</body>
+</html>
